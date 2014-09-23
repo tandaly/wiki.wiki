@@ -17,3 +17,9 @@
 **[t.js](https://github.com/jasonmoo/t.js)**：模板引擎
 
 **[keymaster](https://github.com/madrobby/keymaster)**：快捷键
+
+
+##### 图表
+
+**[Echarts](https://github.com/ecomfe/echarts)**：百度开发的html5 canvas图表 [官网](http://echarts.baidu.com)
+
